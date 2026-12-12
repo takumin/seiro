@@ -8,8 +8,8 @@ require (
 	github.com/urfave/cli/v3 v3.14.0
 	go.starlark.net v0.0.0-20261204002516-d911e04ae551
 	go.yaml.in/yaml/v4 v4.0.0
-	golang.org/x/crypto v0.60.0
-	golang.org/x/term v0.48.0
+	golang.org/x/crypto v0.61.0
+	golang.org/x/term v0.49.0
 )
 
 require (
