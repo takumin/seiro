@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/diskfs/go-diskfs v1.9.6
 	github.com/dypflying/go-qcow2lib v1.0.0
-	github.com/urfave/cli/v3 v3.15.1
+	github.com/urfave/cli/v3 v3.15.2
 	go.starlark.net v0.0.0-20261204002516-d911e04ae551
 	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/crypto v0.61.0
